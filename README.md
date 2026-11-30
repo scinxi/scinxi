@@ -1,6 +1,6 @@
 # YOOO, I'm Haziq 👋
 
-- Final-year Pure Mathematics student at Universiti Teknologi Malaysia (UTM)
+- Final-year Mathematics student at Universiti Teknologi Malaysia (UTM)
 - Learning data analytics, with a focus on Excel, Power BI, Python, Tableau, SQL
 - Skills: Excel, Power BI, Python, MySQL, data cleaning, data visualization, exploratory data analysis
 
