@@ -12,7 +12,7 @@ Cleaned a raw layoffs dataset: removed duplicates, standardized values, handled 
 
 ### Layoffs Exploratory Data Analysis (MySQL)
 Exploratory data analysis of tech layoffs using MySQL: grouping, CTEs, rolling totals and window functions.
-[View Project](paste-repo-link-here)
+[View Project](https://github.com/scinxi/layoffs-exploratory-data-analysis-sql)
 
 <!--
 **scinxi/scinxi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
