@@ -4,6 +4,7 @@
 - Learning data analytics, with a focus on SQL
 - Skills: SQL, MySQL, data cleaning, exploratory data analysis
 - Currently learning: Excel, Power BI, Python, Tableau
+- Looking for: data analytics internship, 22 March to 6 August 2027
 
 ## Portfolio Projects
 
