@@ -1,4 +1,4 @@
-# elloo, I'm Haziq 👋
+# Hello, I'm Haziq 👋
 
 - Final-year Mathematics student at Universiti Teknologi Malaysia (UTM)
 - Learning data analytics, with a focus on SQL
