@@ -2,8 +2,8 @@
 
 - Final-year Mathematics student at Universiti Teknologi Malaysia (UTM)
 - Learning data analytics, with a focus on SQL
-- Skills: SQL, MySQL, data cleaning, exploratory data analysis
-- Currently learning: Excel, Power BI, Python, Tableau
+- Skills: Power BI, Power Query, SQL, MySQL, data cleaning, exploratory data analysis
+- Currently learning: Excel, Python
 - Looking for: data analytics internship, 22 March to 6 August 2027
 
 ## Portfolio Projects
